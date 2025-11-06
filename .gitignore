@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Virtual env
+.venv/
+venv/
+
+# Node
+frontend/node_modules/
+frontend/.angular/
+
+# IDE / Sistema
+.DS_Store
+.idea/
+.vscode/
+
+# Build
+dist/
+build/
+
+# SQLite (si usaste)
+*.db
+
