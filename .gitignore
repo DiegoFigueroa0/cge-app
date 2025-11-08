@@ -1,20 +1,15 @@
+# macOS / IDE
+.DS_Store
+.idea/
+.vscode/
+
 # Python
+**/__pycache__/
+**/*.py[cod]
 backend/.venv/
-backend/__pycache__/
-backend/.pytest_cache/
-backend/*.sqlite3
+backend/.env
 
 # Node/Angular
 frontend/node_modules/
 frontend/dist/
 frontend/.angular/cache/
-
-# macOS
-.DS_Store
-
-# Logs
-*.log
-
-# Env
-backend/.env
-frontend/.env
