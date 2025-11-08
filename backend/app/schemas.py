@@ -1,3 +1,4 @@
+from datetime import datetime, date
 from pydantic import BaseModel, EmailStr, Field
 from typing import Optional
 
@@ -32,22 +33,22 @@ class MedidorOut(MedidorBase):
     class Config: from_attributes = True
 
 # --- Lectura ---
-class LecturaIn(BaseModel):
-    id_medidor: int
-    anio: int
-    mes: int
-    lectura_actual: int  # nuevo: valor leído del medidor en ese mes
-    observacion: Optional[str] = None
+class LecturaBase(BaseModel):
+    medidor_id: int
+    fecha_lectura: date
+    lectura_actual: int
 
-class LecturaOut(BaseModel):
-    id_lectura: int
-    id_medidor: int
-    anio: int
-    mes: int
-    lectura_kwh: int
-    observacion: Optional[str] = None
-    class Config: from_attributes = True
+class LecturaCreate(LecturaBase):
+    medidor_id: int
+    fecha: date
+    lectura_actual: float
 
+class LecturaOut(LecturaBase):
+    id: int
+    created_at: datetime
+
+    class Config:
+        from_attributes = True
 # --- Boleta ---
 class BoletaCreate(BaseModel):
     id_cliente: int
