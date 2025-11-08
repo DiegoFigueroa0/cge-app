@@ -1,25 +1,20 @@
 # Python
-__pycache__/
-*.pyc
-.env
+backend/.venv/
+backend/__pycache__/
+backend/.pytest_cache/
+backend/*.sqlite3
 
-# Virtual env
-.venv/
-venv/
-
-# Node
+# Node/Angular
 frontend/node_modules/
-frontend/.angular/
+frontend/dist/
+frontend/.angular/cache/
 
-# IDE / Sistema
+# macOS
 .DS_Store
-.idea/
-.vscode/
 
-# Build
-dist/
-build/
+# Logs
+*.log
 
-# SQLite (si usaste)
-*.db
-
+# Env
+backend/.env
+frontend/.env
